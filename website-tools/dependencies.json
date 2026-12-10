@@ -1,0 +1,366 @@
+{
+  "schema": 1,
+  "observedAt": "2026-12-10",
+  "productSourceCommit": "1733de99fd9c3cab7cfd48332d40f9a4afdec590",
+  "studioSourceRepository": "Trevlabev/GreenKappa-Labs",
+  "studioSourceCommit": "acb6c0b0dd3fea33d68f58a9dde50219473cf3b4",
+  "requiredPages": [
+    "404.html",
+    "cards/index.html",
+    "cascade/index.html",
+    "classic/index.html",
+    "index.html",
+    "showcase/index.html",
+    "start/index.html"
+  ],
+  "roots": [
+    "https://greenkappalabs.art/assets/brand/product-editorial.css?v=20261209-02",
+    "https://greenkappalabs.art/assets/exhibits/editorial.css?v=1",
+    "https://greenkappalabs.art/assets/motion/arrival/arrival.css?v=1",
+    "https://greenkappalabs.art/assets/motion/motion-player.css?v=20261209-editorial-2",
+    "https://greenkappalabs.art/card-games/agent-fault/cascade-demo-embed.css",
+    "https://greenkappalabs.art/card-games/agent-fault/demo-embed.css",
+    "https://greenkappalabs.art/card-games/agent-fault/how-to-play.css",
+    "https://greenkappalabs.art/card-games/agent-fault/palette.css",
+    "https://greenkappalabs.art/card-games/agent-fault/product-3d.css",
+    "https://greenkappalabs.art/card-games/agent-fault/showcase/showcase.css?v=2",
+    "https://greenkappalabs.art/card-games/card-games.css",
+    "https://greenkappalabs.art/card-games/game-detail.css",
+    "https://greenkappalabs.art/flagship.css?v=20261209-density",
+    "https://greenkappalabs.art/studio-subpages.css?v=20261209-density",
+    "https://greenkappalabs.art/style.css"
+  ],
+  "graph": {
+    "assets/brand/product-editorial.css": {
+      "blob": "524abeeca3a6283a6ceee5ea120545233b619ae6",
+      "references": [
+        "https://greenkappalabs.art/assets/brand/typography.css?v=1"
+      ]
+    },
+    "assets/brand/typography.css": {
+      "blob": "bfd84c20f19c7b32d47bca7a63e0b85231ed23e8",
+      "references": [
+        "https://greenkappalabs.art/assets/brand/fonts/space-grotesk-latin.woff2",
+        "https://greenkappalabs.art/assets/brand/fonts/manrope-latin.woff2"
+      ]
+    },
+    "assets/exhibits/editorial.css": {
+      "blob": "ef688a0908cdcbb52264c0bc92756ba5cba60681",
+      "references": []
+    },
+    "assets/motion/arrival/arrival.css": {
+      "blob": "3ab8c5e47fce3966ac2135afcad30290a0f03dc8",
+      "references": []
+    },
+    "assets/motion/motion-player.css": {
+      "blob": "f9e8a87e4ad6d4908699428ef01fd4ea084b85a1",
+      "references": []
+    },
+    "card-games/agent-fault/cascade-demo-embed.css": {
+      "blob": "ad88fa260465ebcb58926da21799e77362daed39",
+      "references": [
+        "https://greenkappalabs.art/assets/brand/fonts/barlow-condensed-latin-500-normal.woff2",
+        "https://greenkappalabs.art/assets/brand/fonts/barlow-condensed-latin-600-normal.woff2",
+        "https://greenkappalabs.art/assets/brand/fonts/barlow-condensed-latin-700-normal.woff2",
+        "https://greenkappalabs.art/assets/brand/fonts/barlow-condensed-latin-800-normal.woff2",
+        "https://greenkappalabs.art/assets/brand/fonts/barlow-condensed-latin-900-normal.woff2",
+        "https://greenkappalabs.art/assets/brand/fonts/dm-sans-latin-wght-normal.woff2"
+      ]
+    },
+    "card-games/agent-fault/demo-embed.css": {
+      "blob": "dabcfa4730754f0702e78e9a9288d05880029e24",
+      "references": []
+    },
+    "card-games/agent-fault/how-to-play.css": {
+      "blob": "b6b7b782b33803fa017b164b5f4cc63d98e6a6b5",
+      "references": []
+    },
+    "card-games/agent-fault/palette.css": {
+      "blob": "45c0e5122c3b69eb3d4527f05f919716779e2327",
+      "references": []
+    },
+    "card-games/agent-fault/product-3d.css": {
+      "blob": "b8f06e7b6abad8ad08c3877fa80097710d5c2c7c",
+      "references": []
+    },
+    "card-games/agent-fault/showcase/showcase.css": {
+      "blob": "2315ea67dd0048dba9f9f74eabe61236cc5927a8",
+      "references": []
+    },
+    "card-games/card-games.css": {
+      "blob": "5aa8326ae06fcb7559e83cf4a61b3b2f44d21022",
+      "references": []
+    },
+    "card-games/game-detail.css": {
+      "blob": "8ccb649c94863b0387412aaa0411e319741ed96b",
+      "references": []
+    },
+    "flagship.css": {
+      "blob": "bba5dda1b60b302493773f590dcccbc3a2b40a53",
+      "references": []
+    },
+    "studio-subpages.css": {
+      "blob": "659c042bb5d8e80a754777e272fe6f85efd3d7d4",
+      "references": []
+    },
+    "style.css": {
+      "blob": "231568bb3ff7c28f3a11ccd797f817b18f841fb5",
+      "references": [
+        "https://greenkappalabs.art/card-games/assets/no-such-room-vertical-promo-approved-20261118.jpg"
+      ]
+    }
+  },
+  "unreviewed": [],
+  "dependencies": {
+    "pages": {
+      "404.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/"
+        ],
+        "studioResources": [],
+        "externalStyles": [],
+        "inlineScriptLiteralCandidates": []
+      },
+      "cards/index.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/",
+          "https://greenkappalabs.art/card-games/agent-fault/review-v09/"
+        ],
+        "studioResources": [],
+        "externalStyles": [],
+        "inlineScriptLiteralCandidates": []
+      },
+      "cascade/index.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/",
+          "https://greenkappalabs.art/card-games/agent-fault/cascade-demo.html"
+        ],
+        "studioResources": [
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/cascade.mp4"
+        ],
+        "externalStyles": [],
+        "inlineScriptLiteralCandidates": []
+      },
+      "classic/index.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/",
+          "https://greenkappalabs.art/card-games/agent-fault/classic-demo.html"
+        ],
+        "studioResources": [
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/classic-web.mp4"
+        ],
+        "externalStyles": [],
+        "inlineScriptLiteralCandidates": []
+      },
+      "index.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/",
+          "https://greenkappalabs.art/card-games/",
+          "https://greenkappalabs.art/card-games/agent-fault/cascade-demo.html",
+          "https://greenkappalabs.art/card-games/agent-fault/classic-demo.html",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/box-and-deck.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/open-box.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/three-decks.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/viewer.html",
+          "https://greenkappalabs.art/card-games/agent-fault/promo/AF_PROMO_DRIVE_AI_INSANE_20261118.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/review-v09/",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/cascade.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/classic-web.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/conditional-failure-web.mp3",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/trailer-web.mp4",
+          "https://greenkappalabs.art/card-games/bi-panic/",
+          "https://greenkappalabs.art/card-games/not-to-scale/",
+          "https://greenkappalabs.art/card-games/small-gods-large-debts/",
+          "https://greenkappalabs.art/discover/",
+          "https://greenkappalabs.art/journal/failure-as-a-game-mechanic/",
+          "https://greenkappalabs.art/privacy.html",
+          "https://greenkappalabs.art/work/agent-fault/"
+        ],
+        "studioResources": [
+          "https://greenkappalabs.art/assets/brand/product-editorial.css?v=20261209-02",
+          "https://greenkappalabs.art/assets/exhibits/editorial.css?v=1",
+          "https://greenkappalabs.art/assets/greenkappa-logo.png",
+          "https://greenkappalabs.art/assets/motion/arrival/arrival.css?v=1",
+          "https://greenkappalabs.art/assets/motion/motion-player.css?v=20261209-editorial-2",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/backs/interference.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/backs/scenario.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-001.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-001.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-013.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-001.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/cascade-demo-embed.css",
+          "https://greenkappalabs.art/card-games/agent-fault/demo-embed.css",
+          "https://greenkappalabs.art/card-games/agent-fault/how-to-play.css",
+          "https://greenkappalabs.art/card-games/agent-fault/palette.css",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d.css",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/box-and-deck.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/open-box.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/three-decks.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/viewer.html?embed=1",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/cascade.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/cascade.vtt",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/classic-web.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/classic.vtt",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/conditional-failure-web.mp3",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/hero.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/ident.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/poster.jpg",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/showcase.css?v=2",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/trailer-web.mp4",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/trailer.vtt",
+          "https://greenkappalabs.art/card-games/assets/no-such-room-product.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-box-and-cards.webp",
+          "https://greenkappalabs.art/card-games/card-games.css",
+          "https://greenkappalabs.art/card-games/game-detail.css",
+          "https://greenkappalabs.art/flagship.css?v=20261209-density",
+          "https://greenkappalabs.art/studio-subpages.css?v=20261209-density",
+          "https://greenkappalabs.art/style.css"
+        ],
+        "externalStyles": [
+          "https://greenkappalabs.art/assets/brand/product-editorial.css?v=20261209-02",
+          "https://greenkappalabs.art/assets/exhibits/editorial.css?v=1",
+          "https://greenkappalabs.art/assets/motion/arrival/arrival.css?v=1",
+          "https://greenkappalabs.art/assets/motion/motion-player.css?v=20261209-editorial-2",
+          "https://greenkappalabs.art/card-games/agent-fault/cascade-demo-embed.css",
+          "https://greenkappalabs.art/card-games/agent-fault/demo-embed.css",
+          "https://greenkappalabs.art/card-games/agent-fault/how-to-play.css",
+          "https://greenkappalabs.art/card-games/agent-fault/palette.css",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d.css",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/showcase.css?v=2",
+          "https://greenkappalabs.art/card-games/card-games.css",
+          "https://greenkappalabs.art/card-games/game-detail.css",
+          "https://greenkappalabs.art/flagship.css?v=20261209-density",
+          "https://greenkappalabs.art/studio-subpages.css?v=20261209-density",
+          "https://greenkappalabs.art/style.css"
+        ],
+        "inlineScriptLiteralCandidates": [
+          "https://greenkappalabs.art/assets/arcana/",
+          "https://greenkappalabs.art/assets/arcana/studio-navigator.svg",
+          "https://greenkappalabs.art/assets/brand/GK-BR-005_Emblem.svg",
+          "https://greenkappalabs.art/assets/motion/arrival/",
+          "https://greenkappalabs.art/assets/motion/v03/",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-001.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-002.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-003.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-004.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-005.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-FLT-006.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-001.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-002.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-003.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-004.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-005.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-006.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-007.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-008.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-009.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-010.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-011.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-012.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-013.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-014.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-015.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-016.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-017.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-018.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-019.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-020.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-021.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-022.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-023.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-024.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-025.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-026.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-027.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-028.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-029.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-030.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-031.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-032.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-033.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-034.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-035.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-INF-036.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-001.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-002.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-003.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-004.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-005.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-006.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-007.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-008.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-009.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-010.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-011.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-012.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-013.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-014.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-015.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-016.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-017.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-018.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-019.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-020.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-021.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-022.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-023.webp",
+          "https://greenkappalabs.art/card-games/agent-fault/assets/fronts/AF-SCN-024.webp",
+          "https://greenkappalabs.art/card-games/assets/no-such-room-vertical-promo-approved-20261118.jpg",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/gilt.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/hourglass-card-back.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/keth.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/noid.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/nulve.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/ravel.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/riff.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/tally.webp",
+          "https://greenkappalabs.art/card-games/assets/sgld-20261120/veshka.webp",
+          "https://greenkappalabs.art/card-games/bi-panic/assets/die.png",
+          "https://greenkappalabs.art/data/products.json",
+          "https://greenkappalabs.art/media/motion/"
+        ]
+      },
+      "showcase/index.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/box-and-deck.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/open-box.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/three-decks.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/viewer.html",
+          "https://greenkappalabs.art/work/agent-fault/"
+        ],
+        "studioResources": [
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/box-and-deck.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/open-box.png",
+          "https://greenkappalabs.art/card-games/agent-fault/product-3d/three-decks.png",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/conditional-failure-web.mp3",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/poster.jpg",
+          "https://greenkappalabs.art/card-games/agent-fault/showcase/trailer-web.mp4"
+        ],
+        "externalStyles": [],
+        "inlineScriptLiteralCandidates": []
+      },
+      "start/index.html": {
+        "studioNavigation": [
+          "https://greenkappalabs.art/",
+          "https://greenkappalabs.art/privacy.html"
+        ],
+        "studioResources": [],
+        "externalStyles": [],
+        "inlineScriptLiteralCandidates": []
+      }
+    },
+    "css": {
+      "experience.css": [],
+      "start/guide.css": [],
+      "website-shell.css": [],
+      "404.html": []
+    }
+  },
+  "limitations": [
+    "Static lexical inventory, not a browser network trace.",
+    "Studio CSS verified from pinned Git source, not live HTTP. Dynamic scripts, computed selectors, srcset and external embeds are not fully expanded.",
+    "No asset rights or live delivery attestation; no assets copied."
+  ]
+}
