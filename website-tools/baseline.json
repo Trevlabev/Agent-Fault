@@ -1,8 +1,8 @@
 {
-  "version": 1,
+  "version": 2,
   "domain": "agentfault.site",
-  "sourceCommit": "2fbcc8279846e6e8b594adfad2d0a835de0f1417",
-  "homepageBlob": "2d83232fa98073936ad78127079cb90afd14c732",
+  "sourceCommit": "24c956927eb0786c649db2e2e8bffc4ceb8ad3d2",
+  "homepageBlob": "23f340d77f2c390ea1e5997296bc3b7d4093d837",
   "sections": 17,
   "scripts": 14,
   "inventory": {
@@ -10,7 +10,6 @@
       "https://greenkappalabs.art/",
       "https://greenkappalabs.art/assets/brand/product-editorial.css?v=20261209-02",
       "https://greenkappalabs.art/assets/exhibits/editorial.css?v=1",
-      "https://greenkappalabs.art/assets/greenkappa-logo.png",
       "https://greenkappalabs.art/assets/motion/arrival/arrival.css?v=1",
       "https://greenkappalabs.art/assets/motion/motion-player.css?v=20261209-editorial-2",
       "https://greenkappalabs.art/card-games/",
@@ -180,7 +179,10 @@
       "script.js"
     ],
     "localRefs": [
-      "./website-shell.css?v=1"
+      "./website-shell.css?v=1",
+      "/favicon.svg",
+      "/studio-endorsement.css",
+      "/studio-mark.svg"
     ],
     "externalHosts": [
       "agent-fault-classic-cf.grenkappa459.workers.dev",
